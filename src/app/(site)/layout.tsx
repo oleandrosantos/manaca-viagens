@@ -66,10 +66,10 @@ export default async function SiteLayout({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="brand-logo-img"
-                src={getAssetPath('/media/logo-original.png')}
+                src={getAssetPath('/media/logo.png')}
                 alt="Manacá Viagens"
-                width={1983}
-                height={793}
+                width={505}
+                height={483}
               />
             </Link>
             <HeaderNav />
@@ -83,10 +83,10 @@ export default async function SiteLayout({
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   className="footer-brand-logo"
-                  src={getAssetPath('/media/logo-original.png')}
+                  src={getAssetPath('/media/logo.png')}
                   alt="Manacá Viagens"
-                  width={1983}
-                  height={793}
+                  width={505}
+                  height={483}
                   loading="lazy"
                 />
               </Link>
