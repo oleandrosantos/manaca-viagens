@@ -526,10 +526,10 @@ p {
   inset: 0;
   background: linear-gradient(
     to top,
-    rgba(16, 25, 20, 0.94) 0%,
-    rgba(16, 25, 20, 0.94) 35%,
-    rgba(16, 25, 20, 0.82) 58%,
-    transparent 100%
+    rgba(20, 16, 21, 0.68) 0%,
+    rgba(20, 16, 21, 0.34) 28%,
+    rgba(20, 16, 21, 0.06) 50%,
+    transparent 66%
   );
   pointer-events: none;
 }
@@ -564,6 +564,7 @@ p {
   line-height: 1.15;
   color: #ffffff;
   margin: 0;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
 }
 .card-content > span {
   font-size: 13px;
@@ -572,6 +573,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
   transition: color 0.2s;
 }
 .destination-card:hover .card-content > span {
@@ -796,9 +798,9 @@ p {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(20, 10, 18, 0.08) 0%,
-    rgba(20, 10, 18, 0.40) 50%,
-    rgba(20, 10, 18, 0.82) 100%
+    transparent 0%,
+    rgba(20, 10, 18, 0.24) 50%,
+    rgba(20, 10, 18, 0.68) 100%
   );
   pointer-events: none;
 }
@@ -1163,9 +1165,9 @@ p {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(20, 14, 21, 0.64) 0%,
-    rgba(20, 14, 21, 0.38) 50%,
-    rgba(20, 14, 21, 0.12) 100%
+    rgba(20, 14, 21, 0.42) 0%,
+    rgba(20, 14, 21, 0.2) 48%,
+    rgba(20, 14, 21, 0.02) 100%
   );
   pointer-events: none;
 }
